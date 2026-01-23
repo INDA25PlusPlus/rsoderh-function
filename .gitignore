@@ -1,0 +1,6 @@
+/.direnv
+
+# Build files
+/main
+*.hi
+*.o
