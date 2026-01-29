@@ -2,5 +2,7 @@
 
 # Build files
 /main
+/lamps
+/4Thought
 *.hi
 *.o
